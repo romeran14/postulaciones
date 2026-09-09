@@ -1,0 +1,9 @@
+.atl/
+cv/originales/
+borradores/
+node_modules/
+*.log
+.env
+.env.*
+.env
+env.local

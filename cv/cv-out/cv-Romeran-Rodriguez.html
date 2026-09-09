@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>CV — Romeran Rodriguez</title>
+<style>/* Harvard-style CV — serif, centered header, section rules, compact */
+/* Harvard-style CV — serif, centered header, section rules, compact */
+@page { margin: 0.5in 0.75in; size: letter; }
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: "Times New Roman", Times, Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.35;
+  color: #000;
+  max-width: 8.5in;
+  margin: 0 auto;
+  padding: 0in 0.25in;
+}
+
+/* ── Header ── */
+h1 {
+  text-align: center;
+  font-size: 22pt;
+  font-weight: bold;
+  letter-spacing: 1pt;
+  margin-bottom: 4pt;
+}
+
+.contact {
+  text-align: center;
+  font-size: 10pt;
+  color: #222;
+  margin-bottom: 2pt;
+}
+
+.contact a {
+  color: #1a0dab;
+  text-decoration: underline;
+}
+
+.contact a:hover {
+  color: #0000ee;
+}
+
+/* Print styles — keep links visible */
+@media print {
+  .contact a {
+    text-decoration: underline;
+    color: #1a0dab;
+  }
+}
+
+/* Horizontal rule under contact */
+.contact-hr {
+  border: none;
+  border-top: 1pt solid #000;
+  margin: 6pt 0 10pt 0;
+}
+
+/* ── Summary ── */
+body > .summary {
+  font-size: 10.5pt;
+  margin-bottom: 10pt;
+  text-align: center;
+  font-style: italic;
+}
+
+/* ── Section headers ── */
+h2 {
+  font-size: 14pt;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 0.5pt;
+  border-bottom: 1.5pt solid #000;
+  padding-bottom: 2pt;
+  margin-top: 22pt;
+  margin-bottom: 6pt;
+}
+
+/* ── Job entries ── */
+h3 {
+  font-size: 14pt;
+  font-weight: bold;
+  margin-top: 14pt;
+  margin-bottom: 0;
+}
+
+.job-header {
+  font-style: italic;
+  font-size: 10.5pt;
+  color: #222;
+  margin-bottom: 4pt;
+}
+
+/* ── Sub-labels (Frontend Activities, etc.) ── */
+.section-label {
+  font-weight: bold;
+  font-size: 10.5pt;
+  margin-top: 4pt;
+  margin-bottom: 1pt;
+}
+
+/* ─ Lists ── */
+ul {
+  padding-left: 20pt;
+  margin-bottom: 4pt;
+}
+
+li {
+  font-size: 10.5pt;
+  margin-bottom: 1pt;
+  line-height: 1.3;
+}
+
+/* ── Education / Certifications lists ── */
+h2 + ul li,
+.education-list li,
+.cert-list li {
+  font-size: 10.5pt;
+  margin-bottom: 3pt;
+}
+
+
+
+</style>
+</head>
+<body>
+<h1>Romeran Rodriguez</h1>
+<p class="contact">Maracaibo, Venezuela · <a href="https://romerandev.vercel.app/">Portfolio</a> · <a href="https://github.com/romeran14">GitHub</a> · <a href="https://www.linkedin.com/in/romeran-rodriguez-pacheco-93b844156/">LinkedIn</a> · +584126923306 · <a href="mailto:romeran14@gmail.com">romeran14@gmail.com</a></p>
+<hr class="contact-hr"><p class="summary">FullStack Developer with 6 years of work experience in Web development. Knowledge in the following: React.js, Next.js, Typescript, Nest.js, Laravel and MySQL.</p><h2>PROFESSIONAL EXPERIENCE</h2>
+<h3>Marcelo Design (MDX) — Full Stack Developer</h3>
+<p class="job-header">Caracas, Venezuela — August 2025 - May 2026</p><p class="section-label">Main Tasks Overview:</p>
+<ul>
+<li>Development of immersive and interactive web experiences focusing on high-end UI/UX for immersive web pages.</li>
+</ul><p class="section-label">Frontend Activities:</p>
+<ul>
+<li>Advanced web animations and motion graphics with GSAP, Next.js, React, Vanilla JavaScript.</li>
+<li>Complex scroll-triggered animations and interactive elements.</li>
+<li>React Router DOM routing; Next.js file-based routing.</li>
+<li>Contact forms integration.</li>
+</ul><p class="section-label">Backend Activities:</p>
+<ul>
+<li>Scalable microservices and APIs with Nest.js and dependency injection.</li>
+<li>Background pipelines and task queues.</li>
+<li>Caching strategies and optimized DB queries.</li>
+<li>Security: Nest.js Guards, Interceptors, JWT auth with role-based access control.</li>
+<li>CORS, rate limiting, input validation with class-validator.</li>
+<li>Data modeling and migrations with TypeORM.</li>
+<li>Real-time communication with WebSockets.</li>
+<li>Unit and e2e test suites with Jest and Supertest.</li>
+<li>Strict mocking strategies for repositories and external services.</li>
+<li>Postman collections with environment variables and pre-request scripts.</li>
+</ul><h3>Bitnat Redes y Sistemas — Full Stack Developer</h3>
+<p class="job-header">Maracaibo, Venezuela — March 2023 - July 2025</p><p class="section-label">Main Tasks Overview:</p>
+<ul>
+<li>Web apps with React + TypeScript and Next.js.</li>
+<li>Restful APIs with Laravel and MySQL; migrated high-traffic legacy vanilla PHP codebase to Laravel with optimizations.</li>
+</ul><p class="section-label">Frontend Activities:</p>
+<ul>
+<li>Reusable components following SOLID principles; project style guide.</li>
+<li>State management: Redux and Context API.</li>
+<li>REST consumption with axios / SWR / ReduxQuery + caching.</li>
+<li>Session persistence; WebSockets (Pusher.js / laravel-echo).</li>
+<li>React Router DOM; Next.js routing; custom Hooks.</li>
+<li>Refresh-token retry with async-mutex; lazy loading; SSR/SSG with Next.js.</li>
+<li>Forms: Formik, Yup.</li>
+</ul><p class="section-label">Backend Activities:</p>
+<ul>
+<li>DB design, migrations, Eloquent models, route groups, middleware.</li>
+<li>Auth with Laravel Sanctum; server-side validation; Memcached caching.</li>
+<li>Unit tests with Pest; Postman docs; Reverb WebSockets; task scheduling.</li>
+</ul><h3>Tesla Media Group — Frontend Developer</h3>
+<p class="job-header">Los Angeles, U.S. — February 2020 - March 2023</p><p class="section-label">Main Tasks Overview:</p>
+<ul>
+<li>CMS content management, SEO, mobile-friendly development, template customization. PHP, Wordpress, Joomla, JavaScript, JQuery, LESS, Bootstrap, Screaming Frog SEO Spider.</li>
+</ul><p class="section-label">Frontend Activities:</p>
+<ul>
+<li>Install/configure/manage Wordpress, Joomla CMS; core and extension updates.</li>
+<li>Customize and build templates from scratch (SCSS, Bootstrap, responsive).</li>
+<li>Performance optimization; content structuring; custom fields.</li>
+<li>Cross-browser compatibility; custom PHP components/modules (JDatabase).</li>
+<li>On-page SEO (meta, titles, URLs, SEF URLs); Screaming Frog audits; image optimization, caching, CSS/JS minification; backups.</li>
+</ul><h2>EDUCATION</h2>
+<ul class="education-list">
+<li><strong>Diplomado Full Stack Web Developer</strong> (9 months: HTML, CSS, Javascript, SQL, PHP, Python, React.js) — Universidad Privada Rafael Belloso Chacin — Maracaibo, December 2022.</li>
+<li><strong>Mechanical Engineering Degree</strong> — La Universidad del Zulia — Maracaibo, March 2022.</li>
+<li><strong>Ingles Comunicativo</strong>, 504 academic hours — Departamento de Idiomas Modernos (LUZ) — Maracaibo, February 2020.</li>
+</ul><h2>CERTIFICATIONS</h2>
+<ul class="cert-list">
+<li>EF SET English Certificate 70/100 (C1 Advanced) — EF SET, July 2025.</li>
+</ul>
+
+</body>
+</html>
