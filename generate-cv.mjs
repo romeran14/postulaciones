@@ -6,10 +6,11 @@ import puppeteer from "puppeteer";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 
-const mdPath = resolve(__dirname, "cv/cv-base.md");
+const useEs = process.argv.includes("--es");
+const mdPath = resolve(__dirname, useEs ? "cv/cv-base-es.md" : "cv/cv-base.md");
 const cssPath = resolve(__dirname, "cv/cv-out/cv-style.css");
-const outHtml = resolve(__dirname, "cv/cv-out/cv-Romeran-Rodriguez.html");
-const outPdf = resolve(__dirname, "cv/cv-out/cv-Romeran-Rodriguez.pdf");
+const outHtml = resolve(__dirname, useEs ? "cv/cv-out/cv-Romeran-Rodriguez-es.html" : "cv/cv-out/cv-Romeran-Rodriguez.html");
+const outPdf = resolve(__dirname, useEs ? "cv/cv-out/cv-Romeran-Rodriguez-es.pdf" : "cv/cv-out/cv-Romeran-Rodriguez.pdf");
 
 const md = readFileSync(mdPath, "utf-8");
 const css = readFileSync(cssPath, "utf-8");
@@ -19,7 +20,7 @@ let bodyMd = md.replace(/^# .*\n+/, "").replace(/^> .*\n+/g, "");
 const htmlBody = marked.parse(bodyMd);
 
 const fullHtml = `<!DOCTYPE html>
-<html lang="en">
+<html lang="${useEs ? "es" : "en"}">
 <head>
 <meta charset="UTF-8">
 <title>CV — Romeran Rodriguez</title>

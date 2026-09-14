@@ -26,14 +26,22 @@ cover letter, or any recruiter-contact email.
    at the configured English level (see `base/perfil.md`).
 3. If `cv/cv-base.md` changed since the last PDF, regenerate with `npm run cv`
    first.
-4. **Preview with `--dry-run`** — no credentials involved, nothing sent:
+4. **Write the body to a temp file** — this avoids shell argument parsing
+   breaking on newlines (PowerShell truncates `--body` at the first `\n`):
+   ```bash
+   # Write body to a temp file (UTF-8)
+   $bodyFile = "$env:TEMP\email-body-$(Get-Random).txt"
+   Set-Content -Path $bodyFile -Value @"
+   <BODY CONTENT HERE>
+   "@ -Encoding UTF8
+5. **Preview with `--dry-run`** — no credentials involved, nothing sent:
    ```bash
    npm run mail -- --to <EMAIL> --subject "<SUBJECT>" --body "<BODY>" \
      --attach cv/cv-out/cv-Romeran-Rodriguez.pdf --dry-run
    ```
-5. Show the user: recipient, subject, body, and attachment. **Ask for explicit
+6. Show the user: recipient, subject, body, and attachment. **Ask for explicit
    approval.**
-6. Only after a clear yes, run the **real send** (same command, without
+7. Only after a clear yes, run the **real send** (same command, without
    `--dry-run`):
    ```bash
    npm run mail -- --to <EMAIL> --subject "<SUBJECT>" --body "<BODY>" \
@@ -49,6 +57,19 @@ cover letter, or any recruiter-contact email.
 | Character limit given | Respect it, offer a shorter variant |
 | User says "borrador" or "draft" | Use `--dry-run` + show, then real send on approval |
 | User says "envía ya" with full details | Still show summary + ask yes/no |
+
+## Pre-Send Validation Gate (MANDATORY)
+
+Before executing the real send command (without `--dry-run`), verify ALL of these:
+
+| Check | Action if FAIL |
+|---|---|
+| User requested changes to the body | ABORT send. Update body-file first, show new dry-run, wait for explicit approval. |
+| Body-file was modified since last dry-run | Re-run dry-run, show updated preview, wait for approval. |
+| User said "yes" / "send it" but file is stale | ABORT. Say: "The file still has the old text. Let me update it first and show you the corrected draft." |
+| No dry-run was shown for current body-file | Run dry-run first, never send blind. |
+
+**Hard rule:** If the user asked to remove/change something and you haven't updated the body-file and shown the new dry-run, NEVER execute the real send command — even if the user says "send it". Always say: "Let me update the file with your changes first, then I'll show you the corrected draft before sending."
 
 ## Output Contract
 

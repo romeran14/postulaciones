@@ -5,6 +5,7 @@
   "main": "index.js",
   "scripts": {
     "cv": "node generate-cv.mjs",
+    "cv:es": "node generate-cv.mjs --es",
     "mail": "node send-mail.mjs",
     "test": "echo \"Error: no test specified\" && exit 1"
   },

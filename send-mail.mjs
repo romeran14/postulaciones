@@ -1,5 +1,5 @@
 import { readFileSync, existsSync, statSync } from "node:fs";
-import { resolve, dirname } from "node:path";
+import { resolve, dirname, basename } from "node:path";
 import { fileURLToPath } from "node:url";
 import nodemailer from "nodemailer";
 
@@ -106,13 +106,13 @@ const transporter = nodemailer.createTransport({
 
 try {
   const info = await transporter.sendMail({
-    from: GMAIL_USER,
+    from: `"Romeran Rodriguez" <${GMAIL_USER}>`,
     to: args.to,
     cc: args.cc,
     bcc: args.bcc,
     subject: args.subject,
     text: body,
-    attachments: args.attach.map((p) => ({ path: resolve(p) })),
+    attachments: args.attach.map((p) => ({ path: resolve(p), filename: basename(p) })),
   });
   console.log(`SENT messageId=${info.messageId} accepted=${info.accepted.join(",")}`);
 } catch (err) {
