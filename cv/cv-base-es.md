@@ -4,7 +4,7 @@
 <p class="contact">Maracaibo, Venezuela · <a href="https://romerandev.vercel.app/">Portfolio</a> · <a href="https://github.com/romeran14">GitHub</a> · <a href="https://www.linkedin.com/in/romeran-rodriguez-pacheco-93b844156/">LinkedIn</a> · +584126923306 · <a href="mailto:romeran14@gmail.com">romeran14@gmail.com</a></p>
 <hr class="contact-hr">
 
-<p class="summary">Desarrollador FullStack con 6 años de experiencia laboral en desarrollo web. Conocimientos en: React.js, Next.js, TypeScript, Nest.js, Laravel y MySQL.</p>
+<p class="summary">Desarrollador FullStack con 6 años de experiencia laboral en desarrollo web. Conocimientos en: React.js, Next.js, TypeScript, Nest.js, Laravel y MySQL. Desarrollo asistido por IA usando SDD (Spec-Driven Development) con orquestación agéntica.</p>
 
 ## EXPERIENCIA PROFESIONAL
 
@@ -80,6 +80,7 @@
 <li>Optimización de rendimiento; estructuración de contenido; campos personalizados.</li>
 <li>Compatibilidad cross-browser; componentes/módulos PHP personalizados (JDatabase).</li>
 <li>SEO on-page (meta, títulos, URLs, URLs SEF); auditorías con Screaming Frog; optimización de imágenes, caché, minificación CSS/JS; respaldos.</li>
+<li>Implementación ADA compliant: estándares de accesibilidad WCAG, navegación por teclado, soporte para lectores de pantalla y cumplimiento de contraste de colores.</li>
 </ul>
 
 ## EDUCACIÓN

@@ -37,7 +37,7 @@ cover letter, or any recruiter-contact email.
 5. **Preview with `--dry-run`** — no credentials involved, nothing sent:
    ```bash
    npm run mail -- --to <EMAIL> --subject "<SUBJECT>" --body "<BODY>" \
-     --attach cv/cv-out/cv-Romeran-Rodriguez.pdf --dry-run
+     --attach cv/cv-out/fullstack/cv-Romeran-Rodriguez.pdf --dry-run
    ```
 6. Show the user: recipient, subject, body, and attachment. **Ask for explicit
    approval.**
@@ -45,7 +45,7 @@ cover letter, or any recruiter-contact email.
    `--dry-run`):
    ```bash
    npm run mail -- --to <EMAIL> --subject "<SUBJECT>" --body "<BODY>" \
-     --attach cv/cv-out/cv-Romeran-Rodriguez.pdf
+     --attach cv/cv-out/fullstack/cv-Romeran-Rodriguez.pdf
    ```
 
 ## Decision Gates
@@ -82,6 +82,6 @@ Return:
 ## Security rules
 
 - NEVER read, print, or mention `.env` contents. The script loads credentials.
-- Attach ONLY `cv/cv-out/cv-Romeran-Rodriguez.pdf`. No other files.
+- Attach ONLY `cv/cv-out/fullstack/cv-Romeran-Rodriguez.pdf` (or the appropriate variant: `frontend/`, `es/`, or `mobile/`). No other files.
 - If auth fails, tell the user to check 2FA / app password — do NOT retry in
   a loop or touch credentials.

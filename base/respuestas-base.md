@@ -79,8 +79,7 @@ Reusable SOLID components, project style guide (Bitnat), custom hooks;
 React, TypeScript, Next.js, Redux, Context API, Formik, SCSS, Bootstrap, GSAP.
 
 ## Accesibilidad (EN)
-Semantic HTML, clear hierarchies, Formik/Yup + server-side validation,
-responsive, cross-browser/multi-device.
+Yes, I regularly implement web accessibility following WCAG 2.1 AA standards in my projects. Semantic HTML structure with proper heading hierarchies and ARIA landmarks, form validation with clear error messages and ARIA attributes (Formik/Yup + server-side validation), keyboard navigation support in React components, responsive design across devices, cross-browser compatibility testing, color contrast compliance, focus indicators, and screen reader compatibility testing.
 
 ## Automatizacion (ES)
 App de sorteos ruleta en vivo para TV Android: backend Laravel (ganador

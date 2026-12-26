@@ -1,4 +1,4 @@
-import { readFileSync, writeFileSync } from "node:fs";
+import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
 import { resolve, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { marked } from "marked";
@@ -7,10 +7,16 @@ import puppeteer from "puppeteer";
 const __dirname = dirname(fileURLToPath(import.meta.url));
 
 const useEs = process.argv.includes("--es");
-const mdPath = resolve(__dirname, useEs ? "cv/cv-base-es.md" : "cv/cv-base.md");
+const useFrontend = process.argv.includes("--frontend");
+const useMobile = process.argv.includes("--mobile");
+const mdPath = resolve(__dirname, useMobile ? "cv/cv-base-mobile.md" : useFrontend ? "cv/cv-base-frontend.md" : useEs ? "cv/cv-base-es.md" : "cv/cv-base.md");
 const cssPath = resolve(__dirname, "cv/cv-out/cv-style.css");
-const outHtml = resolve(__dirname, useEs ? "cv/cv-out/cv-Romeran-Rodriguez-es.html" : "cv/cv-out/cv-Romeran-Rodriguez.html");
-const outPdf = resolve(__dirname, useEs ? "cv/cv-out/cv-Romeran-Rodriguez-es.pdf" : "cv/cv-out/cv-Romeran-Rodriguez.pdf");
+
+const outDir = resolve(__dirname, useMobile ? "cv/cv-out/mobile" : useFrontend ? "cv/cv-out/frontend" : useEs ? "cv/cv-out/es" : "cv/cv-out/fullstack");
+mkdirSync(outDir, { recursive: true });
+
+const outHtml = resolve(outDir, "cv-Romeran-Rodriguez.html");
+const outPdf = resolve(outDir, "cv-Romeran-Rodriguez.pdf");
 
 const md = readFileSync(mdPath, "utf-8");
 const css = readFileSync(cssPath, "utf-8");

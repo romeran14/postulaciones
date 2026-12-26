@@ -3,7 +3,10 @@
   "default_agent": "job-assistant",
   "permission": {
     "bash": {
-      "npm run cv": "allow"
+      "npm run cv": "allow",
+      "npm run cv:es": "allow",
+      "npm run cv:frontend": "allow",
+      "npm run cv:mobile": "allow"
     }
   }
 }
